@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Multithreading Demo</string>
+    <string name="state_idle">Поток не запущен</string>
+    <string name="state_running">Поток работает</string>
+    <string name="state_paused">Поток приостановлен</string>
+    <string name="state_interrupted">Поток прерван</string>
+    <string name="counter_zero">Счётчик: 0</string>
+    <string name="counter_format">Счётчик: %1$d</string>
+    <string name="btn_start">Запустить</string>
+    <string name="btn_pause">Приостановить</string>
+    <string name="btn_resume">Возобновить</string>
+    <string name="btn_interrupt">Прервать</string>
+</resources>
